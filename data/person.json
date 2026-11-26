@@ -1,0 +1,14 @@
+{
+  "name": "Ada Lovelace",
+  "age": 36,
+  "email": "ada@example.com",
+  "address": {
+    "street": "12 Analytical Engine Way",
+    "city": "London",
+    "zip": "N1"
+  },
+  "hobbies": [
+    "mathematics",
+    "programming"
+  ]
+}
