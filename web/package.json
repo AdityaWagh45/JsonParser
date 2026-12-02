@@ -1,0 +1,25 @@
+{
+  "name": "minijson-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser-based JSON to Java and Java to JSON converter for the MiniJSON project.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.2"
+  }
+}

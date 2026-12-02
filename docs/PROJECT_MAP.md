@@ -93,11 +93,13 @@ src/test/java/com/minijson/test/
 ├── ParserTest.java
 ├── MapperTest.java
 ├── IoTest.java
-└── ConfigTest.java
+├── ConfigTest.java
+└── CliTest.java
 ```
 
-Tests are introduced in Phase 8, but you may add quick checks earlier in
-`Main` or in JShell. The test plan is in `docs/TEST_PLAN.md` (created later).
+The regression suites cover core values, writing, parsing, file I/O, mapping,
+configuration, and CLI behavior. The test matrix is in
+`docs/PHASE_08_TESTING_POLISH.md`.
 
 ## File responsibilities and build order
 
